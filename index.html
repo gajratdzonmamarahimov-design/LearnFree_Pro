@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code30 — Барномасозӣ дар 30 рӯз</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Code30 — Барномасозӣ дар 30 рӯз</h1>
+    <p class="sub">5 курс дар як сайт. Якеро интихоб кунед ва дарсҳоро бигузаред.</p>
+
+    <div id="courses" class="grid"></div>
+
+    <div id="course-box" class="panel hidden">
+      <button id="back-btn" class="btn gray">Бозгашт ба 5 курс</button>
+      <h2 id="c-title"></h2>
+      <p id="c-desc" class="sub"></p>
+      <p id="c-prog-text"></p>
+      <div class="bar-bg"><div id="c-prog-fill" class="bar-fill"></div></div>
+
+      <div id="days" class="days"></div>
+
+      <div id="lesson-box" class="panel inner hidden">
+        <h3 id="l-title"></h3>
+        <p id="l-goal" class="bold"></p>
+        <h4>Маълумоти муфассал:</h4>
+        <ul id="l-details"></ul>
+        <h4>Намунаи код:</h4>
+        <pre><code id="l-code"></code></pre>
+        <h4>Супориши амалӣ:</h4>
+        <p id="l-task"></p>
+        <h4>Савол:</h4>
+        <p id="l-question" class="bold"></p>
+        <div id="l-options"></div>
+        <button id="check-btn" class="btn">Ҷавобро санҷ</button>
+        <p id="l-result" class="bold"></p>
+        <hr>
+        <button id="done-btn" class="btn green">Дарс анҷом ёфт</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="lessons.js"></script>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
